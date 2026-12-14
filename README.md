@@ -63,10 +63,13 @@ Searchable & filterable tool list.
 | Tool | Level | Type | Notes | Link |
 |------|-------|------|-------|------|
 | WhatsMyName | Beginner | Web | Fast, curated, no install. ~700+ sites. | [whatsmyname.app](https://whatsmyname.app) |
+| UserSearch | Beginner | Web | Username, email and phone research across public and premium data in one platform. | [usersearch.com](https://usersearch.com/) |
 | Sherlock | Beginner–Int | CLI | Classic. ~400 sites. Fast. `pip install sherlock-project` | [GitHub](https://github.com/sherlock-project/sherlock) |
 | Maigret | Intermediate | CLI | Deep. 3000+ sites, profile extraction, recursive, reports. | [GitHub](https://github.com/soxoj/maigret) |
 | Namechk | Beginner | Web | Availability checker. | [namechk.com](https://namechk.com) |
 | Blackbird | Intermediate | CLI/Web | WhatsMyName-based + extras. | Various |
+
+UserSearch: some username searches need no account; full access requires an account, and premium data is paid.
 
 ### 2. Email Address
 | Tool | Level | Type | Notes | Link |
